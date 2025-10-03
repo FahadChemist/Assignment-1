@@ -1,0 +1,36 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image:url(Images/Background.jpg) ;
+}
+
+h1{
+    font-size: 3.5rem;
+    font-weight: bold;
+    font-style: italic;
+    text-align: center;
+    color:wheat;
+    background-color: grey;
+    margin: 0;
+}
+#hp1{
+    font-size: 2.5rem;
+    color: red;
+    /* background-color: grey; */
+    text-decoration: underline;
+}
+.hp2{
+    font-size: 2.5rem;
+    color: green;
+    /* background-color: grey; */
+    text-decoration: underline;
+}
+h2{
+    font-size: 2.5rem;
+    color: blue;
+    /* background-color: grey; */
+    text-decoration: underline;
+}
+p{
+    font-size: 1.5rem;
+}
